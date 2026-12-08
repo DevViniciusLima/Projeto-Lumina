@@ -1,0 +1,17 @@
+# Frontend (React/Node)
+node_modules/
+dist/
+build/
+.vite/
+*.log
+
+# Backend (Java)
+target/
+bin/
+*.class
+.vscode/
+.idea/
+
+# Sistema (Windows/Mac)
+.DS_Store
+Thumbs.db
