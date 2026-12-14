@@ -2,7 +2,7 @@ import axios from "axios";
 
 // Aqui configuramos o endereço do nosso backend Java
 const api = axios.create({
-  baseURL: "http://localhost:8080/api",
+  baseURL: "https://projeto-lumina-production-28621b68.up.railway.app/api",
 });
 
 export default api;
