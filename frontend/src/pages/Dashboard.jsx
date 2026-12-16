@@ -97,8 +97,10 @@ export default function Dashboard() {
       {
         day: "2-digit",
         month: "2-digit",
+        timeZone: "America/Sao_Paulo",
       },
     );
+
     if (acc[dataFormatada]) {
       acc[dataFormatada] += venda.valorTotal;
     } else {
